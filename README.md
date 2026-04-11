@@ -4,6 +4,16 @@
 
 [Главный хаб Deskgram 2](https://github.com/Deskgram-2/deskgram-2-telegram-automation) · [Сайт](https://deskgram2.com/) · [Telegram-бот](https://t.me/DG2welcomebot) · [Web preview](https://deskgram2.com/web-preview)
 
+## Скриншоты
+
+![Основной экран](assets/screenshots/autoresponder__main__ru.png)
+
+![Исключения](assets/screenshots/autoresponder__exceptions__ru.png)
+
+![AI-настройки](assets/screenshots/autoresponder__ai-settings__ru.png)
+
+![Правила ответа](assets/screenshots/autoresponder__rules__ru.png)
+
 ## Кратко о модуле
 
 | Параметр | Что внутри |
