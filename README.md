@@ -41,6 +41,15 @@
 4. Включите расширенные правила и сбор входящих сообщений.
 5. Выберите аккаунты и запустите модуль.
 
+## Где этот модуль особенно полезен в цепочке
+
+- [Рассылка в ЛС](https://github.com/Deskgram-2/telegram-direct-messaging-deskgram), если после исходящего сообщения нужно не терять входящие ответы;
+- [Нейрорассылка](https://github.com/Deskgram-2/telegram-neuro-mailing-deskgram), если AI-диалог должен продолжаться и после первого касания;
+- [Панель аккаунтов](https://github.com/Deskgram-2/telegram-account-manager-deskgram), если коммуникация идет через разную сетку аккаунтов;
+- [Настройки](https://github.com/Deskgram-2/telegram-automation-settings-deskgram), если AI и общие правила должны быть единообразными;
+- [Управление прокси](https://github.com/Deskgram-2/telegram-proxy-manager-deskgram), если стабильность инфраструктуры влияет на входящий поток;
+- [Диспетчер задач](https://github.com/Deskgram-2/telegram-task-manager-deskgram), если вы отслеживаете рабочий фон и проблемные диалоги централизованно.
+
 ## Как устроен сценарий
 
 ### Основные параметры
@@ -85,6 +94,10 @@ AI-блок помогает сделать ответы более гибким
 - [Главный хаб Deskgram 2](https://github.com/Deskgram-2/deskgram-2-telegram-automation)
 - [Рассылка в ЛС](https://github.com/Deskgram-2/telegram-direct-messaging-deskgram)
 - [Нейрорассылка](https://github.com/Deskgram-2/telegram-neuro-mailing-deskgram)
+- [Панель аккаунтов](https://github.com/Deskgram-2/telegram-account-manager-deskgram)
+- [Настройки](https://github.com/Deskgram-2/telegram-automation-settings-deskgram)
+- [Управление прокси](https://github.com/Deskgram-2/telegram-proxy-manager-deskgram)
+- [Диспетчер задач](https://github.com/Deskgram-2/telegram-task-manager-deskgram)
 
 ## FAQ
 
